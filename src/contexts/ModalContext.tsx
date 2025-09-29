@@ -1,14 +1,12 @@
-import { createContext, useReducer, useEffect } from 'react';
+import { useReducer, useEffect } from 'react';
 import type { ReactNode } from 'react';
 import ModalRenderer from '../components/Modal/ModalRenderer';
+import { ModalContext } from './ModalContext';
 import type {
   ModalState,
   ModalAction,
-  ModalContextType,
   ModalType,
 } from '../types/modal.types';
-
-export const ModalContext = createContext<ModalContextType | undefined>(undefined);
 
 const initialState: ModalState = {
   isOpen: false,
